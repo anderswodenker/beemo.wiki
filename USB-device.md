@@ -16,6 +16,9 @@ create a folder with the device ID (on the USB device) and put the new config in
 create a folder named update on the usb stick (root) and put the new version in it, the system will update to the new version and reboot
 
 DIRECTORY EXAMPLE
--root
+
+-root (stick root)
+
 --update
+
 ---app files (including main.py, sensorlib etc..)
