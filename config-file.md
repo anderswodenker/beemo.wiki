@@ -1,50 +1,51 @@
-[DEFAULT]
-please use international standard (database names): https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-timezone = Europe/Berlin
 
-device_name is also the device id! No spaces or special charakters allowed!
-device_name = dev_device
+[DEFAULT] <br>
+**please use international standard (database names):  https://en.wikipedia.org/wiki/List_of_tz_database_time_zones** <br>
+`timezone = Europe/Berlin` <br>
 
-device location for further purpose? just like Names or GPS Data
-device_location = Basement
+**device_name is also the device id! No spaces or special charakters allowed!** <br>
+`device_name = dev_device`   <br>
 
-seconds of every cycle to gather data
-app_wait_seconds = 900
+**device location for further purpose? just like Names or GPS Data** <br>
+`device_location = Basement` <br>
 
-not implemented yet
-errors_before_restart = 3
+**seconds of every cycle to gather data** <br>
+`app_wait_seconds = 900` <br>
 
-median for all dataset data (excluding aht and fft)
-median = 5
+**not implemented yet** <br>
+`errors_before_restart = 3` <br>
 
-option to delete all data from SD after transfer the data to USB device
-delete_after_usb = 0
+**median for all dataset data (excluding aht and fft)** <br>
+`median = 5` <br>
 
-[AUDIO]
-how long the microphone record
-duration = 180
+**option to delete all data from SD after transfer the data to USB device** <br>
+`delete_after_usb = 0` <br>
 
-sample rate
-fs = 8000
+[AUDIO] <br>
+**how long the microphone record** <br>
+`duration = 180` <br>
 
-True (or 1): the microphone samples .wav files (0.061mb per Second)
-wav=0
+**sample rate** <br>
+`fs = 8000` <br>
 
-true: the microphone samples fft data
-fft=1
+**True (or 1): the microphone samples .wav files (0.061mb per Second)** <br>
+`wav=0` <br>
 
-[SCALE]
-ratio = 29.805333333333333
-offset = 8512671.5
-calibrated = 1
+**true: the microphone samples fft data** <br>
+`fft=1` <br>
 
-weight in grams to calibrate with
-calibrate_weight = 7500
+[SCALE] <br>
+`ratio = 29.805333333333333` <br>
+`offset = 8512671.5` <br>
+`calibrated = 1` <br>
 
-turn on sensors
-[SENSORS]
-scale=0
-dht22=0
-ds18b20=0
-microphone=0
-aht20=0
+**weight in grams to calibrate with** <br>
+`calibrate_weight = 7500` <br>
+
+**turn on sensors** <br>
+[SENSORS] <br>
+`scale=0` <br>
+`dht22=0` <br>
+`ds18b20=0` <br>
+`microphone=0` <br>
+`aht20=0` <br>
