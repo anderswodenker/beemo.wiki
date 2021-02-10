@@ -1,3 +1,7 @@
+_true = 1_
+_false = 0_
+
+# conf.ini
 
 [DEFAULT] <br>
 **please use international standard (database names):  https://en.wikipedia.org/wiki/List_of_tz_database_time_zones** <br>
@@ -28,7 +32,7 @@
 **sample rate** <br>
 `fs = 8000` <br>
 
-**True (or 1): the microphone samples .wav files (0.061mb per Second)** <br>
+**true: the microphone samples .wav files (0.061mb per Second)** <br>
 `wav=0` <br>
 
 **true: the microphone samples fft data** <br>
