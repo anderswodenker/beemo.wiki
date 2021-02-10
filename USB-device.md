@@ -10,6 +10,6 @@
 create a folder with the device ID (on the USB device) and put the new config in it (name it conf.ini). The System will automatically regnocnize the new config and replace it. **No reboot needed!**
 
 ## update the system
-** !!! in development !!!**
+**!!! in development !!!**
 
 create a folder named update on the usb stick (root), the system will update to the new version and reboot
