@@ -1,7 +1,7 @@
 # stick the usb into the device
 
 - LED flashes 3 times: USB Stick is mounted
-- LED turns on green: Everything is transferd to the USB Stick
+- LED turns on green: Everything is transferd to the USB Stick. System is rebooting. Unplug the USB.
 - LED blinks red: Error. Maybe not enought space on the usb stick, wrong format or system damage
 
 
