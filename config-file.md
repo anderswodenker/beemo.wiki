@@ -34,9 +34,9 @@ _false = 0_
 `nfft = 4096` <br>
 
 [SCALE] <br>
-`ratio = 29.805333333333333` <br>
-`offset = 8512671.5` <br>
-`calibrated = 1` <br>
+`ratio = 0` <br>
+`offset = 0` <br>
+`calibrated = 0` <br>
 
 **weight in grams to calibrate with** <br>
 `calibrate_weight = 7500` <br>
