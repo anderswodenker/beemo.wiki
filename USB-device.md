@@ -2,7 +2,7 @@
 (all files must be in the directory with the name of the hive id)
 
 ## change config over USB
--- conf.ini
+-- conf.ini <br>
 the config on the system will be overwritten, except of the scale calibration data
 
 ## tare the scale
