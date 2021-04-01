@@ -1,14 +1,19 @@
-# stick the usb into the device
-
-- LED flashes 3 times: USB Stick is mounted
-- LED turns on green: Everything is transferd to the USB Stick. System is rebooting. Unplug the USB.
-- LED blinks red: Error. Maybe not enought space on the usb stick, wrong format or system damage
-
-
 # OPTIONS
+(all files must be in the directory with the name of the hive id)
 
 ## change config over USB
-create a folder with the device ID (on the USB device) and put the new config in it (name it conf.ini). The System will automatically regnocnize the new config and replace it. **No reboot needed!**
+-- conf.ini
+the config on the system will be overwritten, except of the scale calibration data
+
+## tare the scale
+-- tara
+
+## reset scale
+-- reset
+
+## wittypi schedule script
+-- schedule.wpi
+
 
 ## update the system
 **!!! in development !!!**
