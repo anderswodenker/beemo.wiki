@@ -13,7 +13,7 @@ _false = 0_
 **device location for further purpose? just like Names or GPS Data** <br>
 `device_location = Basement` <br>
 
-**seconds of every cycle to gather data** <br>
+**seconds of every cycle to gather data (if no wittypi connected)** <br>
 `app_wait_seconds = 900` <br>
 
 **not implemented yet** <br>
@@ -22,21 +22,12 @@ _false = 0_
 **median for all dataset data (excluding aht and fft)** <br>
 `median = 5` <br>
 
-**option to delete all data from SD after transfer the data to USB device** <br>
-`delete_after_usb = 0` <br>
-
 [AUDIO] <br>
 **how long the microphone record** <br>
 `duration = 180` <br>
 
 **sample rate** <br>
 `fs = 8000` <br>
-
-**true: the microphone samples .wav files (0.061mb per Second)** <br>
-`wav=0` <br>
-
-**true: the microphone samples fft data** <br>
-`fft=1` <br>
 
 [SCALE] <br>
 `ratio = 29.805333333333333` <br>
@@ -47,9 +38,24 @@ _false = 0_
 `calibrate_weight = 7500` <br>
 
 **turn on sensors** <br>
-[SENSORS] <br>
+[DATA] <br>
 `scale=0` <br>
 `dht22=0` <br>
 `ds18b20=0` <br>
-`microphone=0` <br>
+**true: the microphone samples fft data** <br>
+`fft=0` <br>
+**true: the microphone samples .wav files (0.061mb per Second)** <br>
+`wav=0` <br>
+`aht20=0` <br>
+
+
+**not implemented yet**
+[ERROR]
+`connection=0` <br>
+`system=0` <br>
+`scale=0` <br>
+`dht22=0` <br>
+`ds18b20=0` <br>
+`fft=0` <br>
+`wav=0` <br>
 `aht20=0` <br>
