@@ -52,8 +52,8 @@ _false = 0_
 `aht20=0` <br>
 
 
-**not implemented yet**
-[ERROR]
+**not implemented yet**<br>
+[ERROR] <br>
 `connection=0` <br>
 `system=0` <br>
 `scale=0` <br>
