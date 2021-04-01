@@ -1,9 +1,9 @@
 # GPIO Wiring
 
 ## LED:
-* RED: GPIO 17
-* GREEN: GPIO 23
-* BLUE: GPIO 22
+* RED: GPIO 23
+* GREEN: GPIO 24
+* BLUE: GPIO 25
 
 ## AHT 20
 * VIN: Pin 17 (3.3V)
