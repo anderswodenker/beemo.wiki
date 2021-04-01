@@ -22,12 +22,16 @@ _false = 0_
 **median for all dataset data (excluding aht and fft)** <br>
 `median = 5` <br>
 
+[Online Caluclator](https://techoverflow.net/2020/01/10/fft-frequency-resolution-calculator/)
 [AUDIO] <br>
 **how long the microphone record** <br>
 `duration = 180` <br>
 
 **sample rate** <br>
 `fs = 8000` <br>
+`nperseg = 4096` <br>
+`noverlap = 2048` <br>
+`nfft = 4096` <br>
 
 [SCALE] <br>
 `ratio = 29.805333333333333` <br>
