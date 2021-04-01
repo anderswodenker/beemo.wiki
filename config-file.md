@@ -22,7 +22,7 @@ _false = 0_
 **median for all dataset data (excluding aht and fft)** <br>
 `median = 5` <br>
 
-[Online Caluclator](https://techoverflow.net/2020/01/10/fft-frequency-resolution-calculator/)
+[Online Caluclator](https://techoverflow.net/2020/01/10/fft-frequency-resolution-calculator/) <br>
 [AUDIO] <br>
 **how long the microphone record** <br>
 `duration = 180` <br>
