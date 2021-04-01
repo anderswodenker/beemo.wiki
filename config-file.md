@@ -42,7 +42,6 @@ _false = 0_
 `scale=0` <br>
 `dht22=0` <br>
 `ds18b20=0` <br>
-**true: the microphone samples fft data** <br>
 `fft=0` <br>
 **true: the microphone samples .wav files (0.061mb per Second)** <br>
 `wav=0` <br>
