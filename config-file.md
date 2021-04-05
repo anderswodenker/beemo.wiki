@@ -7,11 +7,8 @@ _false = 0_
 **please use international standard (database names):  https://en.wikipedia.org/wiki/List_of_tz_database_time_zones** <br>
 `timezone = Europe/Berlin` <br>
 
-**device_name is also the device id! No spaces or special charakters allowed!** <br>
-`device_name = dev_device`   <br>
-
-**device location for further purpose? just like Names or GPS Data** <br>
-`device_location = Basement` <br>
+**device id No spaces, 1, True, False or special characters allowed** <br>
+`device_id = dev_device`   <br>
 
 **seconds of every cycle to gather data (if no wittypi connected)** <br>
 `app_wait_seconds = 900` <br>
@@ -21,6 +18,12 @@ _false = 0_
 
 **median for all dataset data (excluding aht and fft)** <br>
 `median = 5` <br>
+
+
+**autoshutdown for wittypi** <br>
+`autoshutdown = 1` <br>
+
+`version = 1.0` <br>
 
 [Online Caluclator](https://techoverflow.net/2020/01/10/fft-frequency-resolution-calculator/) <br>
 [AUDIO] <br>
