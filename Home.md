@@ -9,7 +9,7 @@ SSID = BREEDWATCH
 PW = beemorocks
 
 # WICHTIG
-Hostname im Router ist die ID des Hives
+Hostname im Router ist die ID des Hives <br>
 USB Stick bitte fat32 formatieren
 
 ## ! Zur Kalibration der Waage bitte WLAN einschalten um die Zeit zu synchronisieren.
