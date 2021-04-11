@@ -1,5 +1,5 @@
 # SD Image Link v.0.1.3
-https://www.dropbox.com/s/17hdvz1zk0pbce3/breedwatch0.1.3.zip?dl=0
+https://www.dropbox.com/s/bcpwkr3ri1u1p7d/breedwatch0.1.3rev.zip?dl=0
 
 # SSH
 admin password: beemorocks
