@@ -17,14 +17,14 @@ the config on the system will be overwritten, except of the scale calibration da
 ## change WLAN Network
 -- wpa_supplicant.conf
 
-`country=DE`
-`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
-`update_config=1`
-`network={`
+`country=DE
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+network={
         `ssid="YOURSSID"`
         `psk="SUPERPASSWORD"`
         `key_mgmt=WPA-PSK`
-`}`
+}`
 
 
 ## Update system
