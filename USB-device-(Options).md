@@ -14,16 +14,19 @@ the config on the system will be overwritten, except of the scale calibration da
 ## wittypi schedule script
 -- schedule.wpi
 
+## change WLAN Network
+-- wpa_supplicant.conf
 
-## update the system
-**!!! in development !!!**
+`country=DE`
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
+`update_config=1`
+`network={`
+        `ssid="YOURSSID"`
+        `psk="SUPERPASSWORD"`
+        `key_mgmt=WPA-PSK`
+`}`
 
-create a folder named update on the usb stick (root) and put the new version in it, the system will update to the new version and reboot
 
-DIRECTORY EXAMPLE
+## Update system
+-- update
 
--root (stick root)
-
---update
-
----app files (including main.py, sensorlib etc..)
