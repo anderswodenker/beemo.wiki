@@ -26,6 +26,10 @@ the config on the system will be overwritten, except of the scale calibration da
         ``key_mgmt=WPA-PSK`` <br> 
 `}` <br>
 
+# STOP COMMAND FROM SSH
+
+`sudo supervisorctl stop all`
+
 
 ## Update system
 -- update
