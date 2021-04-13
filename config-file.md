@@ -1,6 +1,9 @@
 _true = 1_
 _false = 0_
 
+[latest config file](https://raw.githubusercontent.com/anderswodenker/beemo/master/conf.ini)
+
+
 # conf.ini
 
 [DEFAULT] <br>
