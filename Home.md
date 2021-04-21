@@ -8,6 +8,10 @@ admin password: beemorocks
 SSID = BREEDWATCH
 PW = beemorocks
 
+# CSV
+
+format: time, device+location, hum, temp, weight, ds18b20x
+
 # WICHTIG
 Hostname im Router ist die ID des Hives <br>
 USB Stick bitte fat32 formatieren <br>
